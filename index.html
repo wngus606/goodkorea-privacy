@@ -37,6 +37,11 @@
 <p>필수 업데이트 확인을 위해 게임은 실행할 때와 다시 열 때 Cloudflare, Inc.(미국)가 호스팅하는 파일(<code>underdog-striker.pages.dev/update.json</code>)에서 지원하는 최소 버전을 받아 옵니다.
 이 요청에는 식별자를 넣지 않으며, 다른 웹 요청처럼 Cloudflare가 파일을 전달하기 위해 기기의 IP 주소를 받습니다.
 개발자는 이 요청으로 이용자 데이터를 보관하지 않으며, Cloudflare의 처리에는 <a href="https://www.cloudflare.com/ko-kr/privacypolicy/">Cloudflare 개인정보처리방침</a>이 적용됩니다.</p>
+<p>1.0.4 버전부터 게임 이용 통계를 위해 Google의 Firebase 애널리틱스(Google 애널리틱스)를 사용합니다.
+게임 실행, 세션, 화면 보기, 광고 노출 같은 이용 기록과 앱 인스턴스 ID, 사용 가능한 Android 광고 ID, IP 주소로 추정한 대략적인 위치가 TLS로 암호화되어 Google로 전송됩니다.
+개발자는 이 통계를 게임을 개선하는 데만 쓰며, 이름이나 연락처 같은 정보는 보내지 않습니다.
+유럽 경제 지역처럼 동의가 필요한 지역에서는 동의 양식에서 기기 정보 저장·접근에 동의한 경우에만 수집하며, 게임 설정의 <strong>광고 개인정보 설정</strong>에서 바꿀 수 있습니다.
+<a href="https://support.google.com/analytics/answer/11582702?hl=ko">Google 애널리틱스의 데이터 수집 안내</a></p>
 <p>게임 첫 화면의 <strong>저장된 커리어</strong>에서 <strong>삭제</strong>를 누르면 해당 커리어를 지울 수 있습니다.
 업적과 설정을 포함한 모든 기기 내 게임 데이터는 Android 설정에서 앱의 저장공간을 비워 삭제할 수 있습니다.
 개발자는 게임 기록을 서버에 보관하지 않습니다.</p>
@@ -112,6 +117,13 @@ analyze usage and performance, and prevent ad fraud. The data is encrypted in tr
 (<code>underdog-striker.pages.dev/update.json</code>) when it starts and when you return to it.
 The request contains no identifiers. Like any web request, Cloudflare receives your device’s IP address to deliver the file.
 The developer does not store user data from this request. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a> governs its processing.</p>
+<p>Starting with version 1.0.4, the game uses Google’s Firebase Analytics (Google Analytics) for usage statistics.
+Usage events such as opening the game, sessions, screen views and ad impressions are sent to Google, encrypted with TLS, together with an app instance ID,
+the Android advertising ID when available, and a general location estimated from your IP address.
+The developer uses these statistics only to improve the game and does not send your name or contact details.
+In regions that require consent, such as the European Economic Area, collection happens only if you agree to storing and accessing information on your device in the consent form.
+You can change this in <strong>광고 개인정보 설정</strong> (Ad privacy settings) in the game settings.
+<a href="https://support.google.com/analytics/answer/11582702?hl=en">How Google Analytics collects data</a></p>
 <p>To erase one career, select <strong>삭제</strong> (Delete) beside that career on the game’s opening screen.
 To remove all local game data, including achievements and settings, clear the app’s storage in Android settings.
 The developer does not keep a server copy of your game progress.</p>
